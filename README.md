@@ -60,7 +60,7 @@ We use SHAP to explain the Random Forest. Each feature gets a value: positive pu
 
 **Global explanation.** The model relies mostly on the event name, identity type, event source, user agent family and number of buckets per minute.
 
-![Global SHAP importance](assets/fig_shap_global.png)
+![Global SHAP importance]
 
 **Local explanation.** In the app, choose an event under "Explain one event" to see which features raised or lowered its score.
 
