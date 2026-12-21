@@ -1,0 +1,4 @@
+case,event,identity,truth,rf_score,anomaly_score,rf_shap_top4,plain_language
+A. True positive of the supervised model,ListObjects,AWSAccount,ATTACK (AnonymousS3Calls),0.716,0.427,identity_type_AWSAccount=+0.105; eventSource_s3.amazonaws.com=+0.077; identity_type_AssumedRole=+0.061; names_per_min=+0.059,statistically unusual combination of features
+"B. Attack in an UNSEEN scenario: missed by supervised, caught by anomaly model",PutObject,IAMUser,ATTACK (MassPutMultipleBuckets),0.121,0.486,eventName_PutObject=-0.047; readOnly=-0.042; eventName_GetObject=-0.037; epm_ident_name=+0.032,touches 10 different buckets within a minute
+C. Benign event raised by the anomaly model (false positive),DeleteObject,IAMUser,benign,0.106,0.473,eventName_GetObject=-0.038; epm_ident_name=+0.037; readOnly=-0.034; buckets_per_min=+0.032,touches 10 different buckets within a minute

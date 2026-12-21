@@ -1,0 +1,3 @@
+file,rows_before,rows_after,missing_user_type_before,missing_user_type_after,invalid_timestamps_before,invalid_timestamps_after,duplicate_eventID_before,duplicate_eventID_after,rows_dropped
+train,4216,4216,3,0,0,0,0,0,0
+base,16495,16486,12,0,0,0,9,0,9

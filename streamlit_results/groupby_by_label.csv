@@ -1,0 +1,3 @@
+attack,epm_ident_median,epm_ident_mean,epm_ident_max,epm_ident_name_median,epm_ident_name_mean,epm_ident_name_max,buckets_per_min_median,buckets_per_min_mean,buckets_per_min_max,names_per_min_median,names_per_min_mean,names_per_min_max
+0,4.0,34.6,224,2.0,30.1,217,1.0,1.6,11,2.0,2.3,12
+1,49.0,42.9,98,47.0,38.3,52,2.0,2.3,10,2.0,2.0,12

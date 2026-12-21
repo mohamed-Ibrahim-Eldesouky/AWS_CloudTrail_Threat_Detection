@@ -1,0 +1,11 @@
+scenario,events,seen_in_train,RF_tuned,IF_tuned,rule
+AnonymousS3Calls,17,True,0.588,0.0,0.235
+AnonymousS3PentestWeirdAPIs,25,False,0.6,0.16,0.2
+FullPersistenceCreationChain,10,False,0.0,0.0,0.0
+MassDeleteMultipleBuckets,510,False,0.0,0.98,0.0
+MassDeleteSingleBucket,302,False,0.0,0.0,0.0
+MassGetMultipleBuckets,535,True,0.935,0.935,0.935
+MassGetSingleBucket,123,True,0.976,0.976,0.976
+MassPutMultipleBuckets,542,False,0.0,0.899,0.0
+MassPutSingleBucket,520,False,0.0,0.962,0.0
+RootFederationTokenGeneration,1,False,0.0,0.0,0.0
