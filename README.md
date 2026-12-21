@@ -53,6 +53,23 @@ Test set: 24,079 events (8 exact duplicates removed), 2,585 attacks, 10 scenario
 
 To reproduce, open `AWS_CloudTrail_Threat_Detection.ipynb` in Google Colab, choose Run all, and upload `base_a.zip`, `train_labeled_a.zip` and `labeled_cloudtrail_a.zip`.
 
+
+## Explainable AI
+
+We use SHAP to explain the Random Forest. Each feature gets a value: positive pushes the score toward "attack", negative pushes it away.
+
+**Global explanation.** The model relies mostly on the event name, identity type, event source, user agent family and number of buckets per minute.
+
+![Global SHAP importance](assets/fig_shap_global.png)
+
+**Local explanation.** In the app, choose an event under "Explain one event" to see which features raised or lowered its score.
+
+**Is it reasonable?** Partly. Many buckets per minute is a meaningful warning sign. Heavy reliance on event name and identity type suggests the model learned the shape of the training attack, which helps explain why it misses new attack types.
+
+**Limits.**
+- SHAP describes the model, not the cause of an event.
+- The Isolation Forest has no SHAP explanation. Its "why" notes are hand-written rules.
+  
 ## Project structure
 
 ```
